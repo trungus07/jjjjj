@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+}
+
+#home img {
+  max-width: 100%;
+  height: auto;
+}
+
+#startBtn, #submitBtn {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+#questionContainer {
+  margin: 20px auto;
+  max-width: 800px;
+  text-align: left;
+}
+
+.question {
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+}
